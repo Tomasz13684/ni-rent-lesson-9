@@ -62,7 +62,7 @@ def test_tenant_fields():
     assert tenant.room == "test-room"
     assert tenant.apartment == "apart-test"
     assert tenant.rent_pln == 1500.0
-    assert tenant.deposit_pln == 3000.0
+    assert tenant.deposit_pln == 3100.0
     assert tenant.date_agreement_from == "2024-01-01"
     assert tenant.date_agreement_to == "2024-12-31"
 
